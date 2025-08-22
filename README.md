@@ -30,8 +30,5 @@ A [Python/Other language] port scanning utility for network analysis and securit
 
 ```bash
 # Clone the repository
-git clone https://github.com/your-username/port-scanner.git
-cd port-scanner
-
-# Install dependencies
-pip install -r requirements.txt
+git clone https://github.com/kobe-ctrl/ScanSecure.git
+cd ScanSecure
